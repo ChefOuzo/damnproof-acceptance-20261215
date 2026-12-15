@@ -1,6 +1,6 @@
 # 2025 Research Snapshot
 
-Revenue increased 43% in 2025, according to the [annual report](https://example.com/annual-report).
+Revenue increased 43% in 2025, according to the [annual report](https://raw.githubusercontent.com/ChefOuzo/damnproof/main/tests/fixtures/github/annual-report-evidence.md).
 
 The supporting footnote is broken: [broken source](https://example.com/404).
 
@@ -19,4 +19,3 @@ The internal source is available at [localhost](http://localhost:8080/private).
 
 This report is intentionally flawed so DamnProof can demonstrate visible findings.
 
-Live acceptance replay marker: updated installation permission verification.
