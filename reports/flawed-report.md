@@ -19,4 +19,4 @@ The internal source is available at [localhost](http://localhost:8080/private).
 
 This report is intentionally flawed so DamnProof can demonstrate visible findings.
 
-Live acceptance replay marker: webhook binding verification.
+Live acceptance replay marker: free-plan public-repository verification.
