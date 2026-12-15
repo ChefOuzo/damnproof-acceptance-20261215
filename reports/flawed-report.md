@@ -17,5 +17,5 @@ The internal source is available at [localhost](http://localhost:8080/private).
 
 ## Limitations
 
-This report is intentionally flawed so DamnProof can demonstrate visible findings in the live replay.
+This report is intentionally flawed so DamnProof can demonstrate visible findings in the live replay again.
 
